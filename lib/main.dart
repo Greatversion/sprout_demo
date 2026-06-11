@@ -1,6 +1,6 @@
 import 'package:camera/camera.dart';
 import 'package:flutter/material.dart';
-import 'package:sprout_for_toddler/home.dart';
+import 'package:sprout_for_toddler/views/home_page.dart';
 
 late CameraDescription firstBackCamera;
 void main() async {
